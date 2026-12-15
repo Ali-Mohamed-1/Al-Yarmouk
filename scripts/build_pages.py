@@ -59,7 +59,6 @@ def build():
     rows = '\n'.join(f'''                    <li><a class="industry" href="Sub%20pages/{quote(ind['file'])}">
                         <span class="hex"><span>{ind['n']}</span></span>
                         <span class="industry-text"><span class="industry-name">{escape(ind['title'])}</span><span class="industry-desc">{escape(ind['blurb'])}</span></span>
-                        <span class="industry-codes">{' · '.join(escape(c) for c in ind['products'])}</span>
                         {ARROW}
                     </a></li>''' for ind in industries)
     index_path = ROOT / 'index.html'
