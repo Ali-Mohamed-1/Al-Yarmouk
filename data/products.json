@@ -5,62 +5,83 @@
       "type": "Solid defoamer",
       "description": "Silicone-based powder defoamer for minerally bound construction materials. Active at low addition levels and easy to dry-mix into cement powder.",
       "facts": { "Form": "Powder", "pH (1%)": "8" },
-      "tds_path": "TDS/SAF.pdf"
+      "tds_path": "New TDS/SAF.pdf"
     },
     "AY-45": {
       "name": "Disperse AY-45",
       "type": "Dispersing agent",
       "description": "Low-viscosity sodium polycarboxylate dispersant for water-based coatings, especially suited to inorganic pigments and fillers.",
       "facts": { "Solids": "38%", "pH": "7.5" },
-      "tds_path": "TDS/Disperse AY- 45 .pdf"
+      "tds_path": "New TDS/Disperse AY45.pdf"
+    },
+    "AY-3030": {
+      "name": "Disperse AY-3030",
+      "type": "Dispersing agent",
+      "description": "Sodium polycarboxylate dispersant for a wide range of water-based coatings. Improves storage stability of pigment dispersions and finished paint.",
+      "facts": { "Solids": "40%", "pH": "7.5" },
+      "tds_path": "New TDS/Disperse AY3030.pdf"
+    },
+    "AY 45P": {
+      "name": "AY 45P",
+      "type": "Admixture additive",
+      "description": "Polycarboxylate for liquid concrete admixtures. Improves wetting and workability, helps dissolve SNF and lignin, and raises early strength.",
+      "facts": { "Solids": "35%", "pH": "7.5" },
+      "tds_path": "New TDS/AY 45P.pdf"
     },
     "AY-50": {
       "name": "Antifoam AY-50",
       "type": "Silicone defoamer",
       "description": "Silicone-containing defoamer for aqueous architectural coatings, liquid admixtures, printing inks and adhesives. Stops microfoam and can be post-added.",
-      "facts": { "PVC range": "30–85", "Carrier": "Water" },
-      "tds_path": "TDS/Antifoam AY-50.pdf"
+      "facts": { "PVC range": "30–85", "Dose": "0.05–1%" },
+      "tds_path": "New TDS/Antifoam AY-50.pdf"
     },
     "AY 10": {
       "name": "Biocide AY 10",
       "type": "Biocide",
       "description": "Stabilized, water-soluble preservative that controls bacteria, yeasts, moulds and algae in adhesives, putties and sealants.",
       "facts": { "pH range": "3–9" },
-      "tds_path": "TDS/Biocide AY 10.pdf"
+      "tds_path": "New TDS/Biocide AY 10.pdf"
+    },
+    "AY PVA 50": {
+      "name": "AY PVA 50",
+      "type": "Polyvinyl acetate dispersion",
+      "description": "Non-plasticized PVAc dispersion for wood glues, sheet and paper adhesives, and floor, wall and ceiling adhesives on absorbent surfaces.",
+      "facts": { "Solids": "50%", "MFFT": "3 °C" },
+      "tds_path": "New TDS/AY PVA 50.pdf"
     },
     "STA-56": {
       "name": "STA-56 Emulsion",
       "type": "Styrene-acrylic emulsion",
       "description": "Elastomeric styrene-acrylic emulsion with high water and alkali resistance and strong adhesion. Free of ammonia, APEO and formaldehyde.",
       "facts": {},
-      "tds_path": "TDS/STA-56 Emulsion.pdf"
+      "tds_path": "New TDS/STA-56 Emulsion.pdf"
     },
     "AY 20 S": {
       "name": "AY 20 S",
       "type": "Surface additive",
       "description": "Silicone- and PFAS-free polyether ester for solvent-borne and solvent-free epoxy and PU coatings. Improves substrate wetting, levelling, slip and gloss.",
       "facts": { "Density": "0.95 g/ml", "Flash point": "110 °C" },
-      "tds_path": "TDS/AY 20 S.pdf"
+      "tds_path": "New TDS/AY 20 S.pdf"
     }
   },
   "industries": [
-    { "n": "01", "file": "paints.html", "tab": "Paint", "title": "Paint additives",
-      "blurb": "Defoamers, dispersants and biocides for water-based paint formulations",
-      "products": ["SAF", "AY-45", "AY-50", "AY 10"] },
-    { "n": "02", "file": "construction.html", "tab": "Construction", "title": "Construction additives",
-      "blurb": "Defoamers and dispersants for mortars, renders and other mineral-bound systems",
-      "products": ["SAF", "AY-45", "AY-50", "AY 10"] },
-    { "n": "03", "file": "ink.html", "tab": "Ink", "title": "Ink additives",
-      "blurb": "Defoamers and biocides for printing inks",
-      "products": ["SAF", "AY-45", "AY-50", "AY 10"] },
-    { "n": "04", "file": "polymer.html", "tab": "Polymer", "title": "Polymer additives",
-      "blurb": "Emulsions and surface additives for polymer and coating systems",
-      "products": ["STA-56", "AY 20 S", "AY-50"] },
-    { "n": "05", "file": "Cementitious.html", "tab": "Cementitious", "title": "Cementitious additives",
-      "blurb": "Additives for cement slurries and oil-well cementing",
-      "products": ["SAF", "AY 20 S", "AY-45"] },
-    { "n": "06", "file": "textile.html", "tab": "Textile", "title": "Textile additives",
-      "blurb": "Wetting, preserving and binding additives for textile processing",
-      "products": ["AY 20 S", "AY 10", "STA-56"] }
+    { "n": "01", "file": "paints.html", "tab": "Paint", "title": "Paint",
+      "blurb": "Dispersants, defoamers, biocides, binders and surface additives for paint formulations",
+      "products": ["AY 20 S", "AY-50", "AY PVA 50", "AY 10", "AY-3030", "AY-45", "STA-56"] },
+    { "n": "02", "file": "construction.html", "tab": "Construction", "title": "Construction",
+      "blurb": "Admixture additives, defoamers, binders and biocides for concrete, mortars and adhesives",
+      "products": ["AY PVA 50", "AY 45P", "AY-50", "AY 10", "STA-56"] },
+    { "n": "03", "file": "ink.html", "tab": "Ink", "title": "Ink",
+      "blurb": "Dispersants, defoamers, binders and biocides for printing inks",
+      "products": ["AY PVA 50", "AY-3030", "AY-50", "AY-45", "AY 10"] },
+    { "n": "04", "file": "polymer.html", "tab": "Polymer", "title": "Polymer",
+      "blurb": "Dispersions, dispersants, defoamers and biocides for polymer systems",
+      "products": ["AY PVA 50", "AY-3030", "AY-50", "AY 10", "AY-45"] },
+    { "n": "05", "file": "Cementitious.html", "tab": "Cementitious", "title": "Cementitious",
+      "blurb": "Defoamers and polymer dispersions for cement-based systems",
+      "products": ["SAF", "AY PVA 50", "STA-56"] },
+    { "n": "06", "file": "textile.html", "tab": "Textile", "title": "Textile",
+      "blurb": "Defoamers, dispersants, binders and biocides for textile processing",
+      "products": ["AY-50", "AY PVA 50", "AY-3030", "AY-45", "AY 10"] }
   ]
 }
