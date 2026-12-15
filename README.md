@@ -24,3 +24,7 @@ favicon.*, icon-*.png, site.webmanifest   Browser and app icons
 3. Run `python scripts/build_pages.py` from the repo root and commit the regenerated pages.
 
 To change the layout of all industry pages, edit `templates/subpage-template.html` and run the script again.
+
+## Changing styles
+
+Edit `css/site.css`, then run `python scripts/build_pages.py`. It stamps every page's stylesheet link with a fingerprint of the CSS (`site.css?v=…`), so visitors never get new pages with an old cached stylesheet. Keep the file name `css/site.css`: renaming or deleting it leaves pages that phones still have cached without styles.

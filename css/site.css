@@ -78,7 +78,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 .industry-text { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
 .industry-name { font: 600 20px/28px var(--display); }
 .industry-desc { font-size: 15px; line-height: 22px; color: var(--text-2); }
-.industry-codes { flex: 0 1 280px; font: 13px/20px var(--mono); color: var(--text-3); }
 .arrow { width: 18px; height: 18px; flex: none; color: var(--text-3); transition: color .16s var(--ease), transform .16s var(--ease); }
 .industry:hover .arrow { color: var(--accent-ink); transform: translateX(2px); }
 
@@ -159,7 +158,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
   .section-head h2, .contact h2 { font-size: 28px; }
   .industry { padding: 20px 4px; gap: 8px 16px; align-items: flex-start; }
   .industry-text { flex-basis: calc(100% - 64px); }
-  .industry-codes { flex: 1 1 100%; padding-left: 56px; font-size: 12px; }
   .industry .arrow { display: none; }
 
   .contact .wrap { padding-top: 64px; padding-bottom: 64px; gap: 32px; }
