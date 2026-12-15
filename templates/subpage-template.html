@@ -1,51 +1,71 @@
 <!DOCTYPE html>
+<!-- Generated from templates/subpage-template.html by scripts/build_pages.py. Edit the template or data/products.json, not this file. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="page-title">Al-Yarmouk</title>
-    <link rel="stylesheet" href="../css/Style.css">
-    <link rel="stylesheet" href="../css/modern-components.css">
-    <link rel="stylesheet" href="../css/normlize.css">
-    <!-- Font Awesome include -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
-    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Google Fonts -->
+    <title>{{title}} | Al-Yarmouk Chemicals</title>
+    <meta name="description" content="{{blurb}}. Data sheets and samples from Al-Yarmouk Chemicals.">
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#009444">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Work+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/site.css">
 </head>
-<body class="modern-background">
-    <!-- Header Component -->
-    <div id="header-container"></div>
-    
-    <!-- Main Content -->
-    <main class="modern-container" style="padding-top: 120px;">
-        <div id="page-header"></div>
-        <div id="products-container"></div>
+<body>
+    <header class="site-header">
+        <div class="wrap">
+            <a href="../index.html" class="logo" aria-label="Al-Yarmouk home"><img src="../images/brand/logo-horizontal.svg" alt="Al-Yarmouk" width="171" height="28"></a>
+            <nav class="nav" aria-label="Main">
+                <a class="nav-link" href="../index.html#products" aria-current="page">Products</a>
+                <a class="nav-link" href="#contact">Contact</a>
+                <a class="btn btn-accent btn-sm" href="mailto:info@alyarmouk-chemicals.com?subject=Sample%20request">Request a sample</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-head wrap">
+            <p class="crumbs"><a href="../index.html#products">Products</a> / <span>{{title}}</span></p>
+            <div class="page-title">
+                <div>
+                    <span class="hex hex-lg"><span>{{n}}</span></span>
+                    <h1>{{title}}</h1>
+                </div>
+                <p>{{blurb}}</p>
+            </div>
+            <nav class="tabs" aria-label="Industries">
+{{tabs}}
+            </nav>
+        </section>
+
+        <section class="products wrap" aria-label="Products">
+{{products}}
+        </section>
+
+        <section class="help" id="contact">
+            <div class="wrap">
+                <div>
+                    <h2>Not sure which product fits your formulation?</h2>
+                    <p>Send us your system and the problem you are solving, and we will suggest a product and send a sample.</p>
+                </div>
+                <div class="help-cta">
+                    <a class="btn btn-accent" href="mailto:info@alyarmouk-chemicals.com?subject={{title_q}}%20question">Ask our team</a>
+                    <span>info@alyarmouk-chemicals.com</span>
+                </div>
+            </div>
+        </section>
     </main>
-    
-    <!-- Footer Component -->
-    <div id="footer-container"></div>
 
-    <!-- JavaScript -->
-    <script src="../js/dynamic-content.js"></script>
-    <script>
-        // Load header and footer components
-        document.addEventListener('DOMContentLoaded', async () => {
-            try {
-                const headerResponse = await fetch('../components/header.html');
-                const headerHtml = await headerResponse.text();
-                document.getElementById('header-container').innerHTML = headerHtml;
-
-                const footerResponse = await fetch('../components/footer.html');
-                const footerHtml = await footerResponse.text();
-                document.getElementById('footer-container').innerHTML = footerHtml;
-            } catch (error) {
-                console.error('Error loading components:', error);
-            }
-        });
-    </script>
+    <footer class="site-footer">
+        <div class="wrap">
+            <img src="../images/brand/logo-horizontal.svg" alt="Al-Yarmouk" width="122" height="20">
+            <small>© 2026 Al-Yarmouk Chemicals</small>
+        </div>
+    </footer>
 </body>
 </html>
